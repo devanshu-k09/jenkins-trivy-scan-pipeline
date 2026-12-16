@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.env
+trivy-report.txt
+trivy-report.json
